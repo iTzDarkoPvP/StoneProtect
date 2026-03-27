@@ -1,0 +1,14 @@
+max-protections: 10
+default-range: 16
+show-particles: true
+particle-type: flame
+economy-plugin: EconomyAPI
+pvp-zone: false # se puede hacer en pvp en piedras de protección true = activado, false = desactivado
+
+mundos-permitidos:
+  - "world"
+  - "Survival"
+  
+database:
+  type: yml
+  save-interval: 60

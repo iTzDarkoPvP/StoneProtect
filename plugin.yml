@@ -1,0 +1,25 @@
+name: StoneProtect
+version: §f1.0.0 By iTzDarkoPvP
+main: StoneProtect\Main
+api: [1.0.0, 2.0.0]
+author: iTzDarkoPvP
+description: Sistema avanzado de protección de piedras
+load: POSTWORLD
+commands:
+  stone:
+    description: Comandos de administrador
+    usage: "/stone <subcomando>"
+    aliases: ["sn"]
+    permission: stoneprotect.admin
+  stoneprotect:
+    description: Comandos para los usuarios
+    usage: "/stoneprotect <subcomando>"
+    aliases: ["st"]
+    permission: stoneprotect.user
+permissions:
+  stoneprotect.admin:
+    default: op
+    description: Permisos de administrador
+  stoneprotect.user:
+    default: true
+    description: Permisos de usuario

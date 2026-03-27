@@ -1,0 +1,11 @@
+1:
+  range: 16
+  price: 100
+  name1: "§l§cPiedra Básica"
+  name2: "§l§cPiedra Básica§r§f\n§fRango 16x16"
+
+4:
+  range: 24
+  price: 250
+  name1: "§l§ePiedra Cobblestone"
+  name2: "§l§ePiedra Cobblestone§r§f\n§fRango 24x24"

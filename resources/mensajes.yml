@@ -1,0 +1,86 @@
+prefijo: "§eStone§fProtect §l§8|§r§f "
+
+plugin-habilitado: "§aPlugin habilitado correctamente"
+plugin-deshabilitado: "§cPlugin deshabilitado"
+
+sin-permiso: "§cNo tienes permiso para usar este comando"
+consola-no-permitido: "§cEste comando solo puede ser usado por jugadores"
+
+ayuda-stone: "§r§fComandos admin StoneProtect §l§8|§r§f{n}§8- §f/stone addstone §l§8<§r§fid§l§8>§r§f §l§8<§r§frango§l§8>§r§f §l§8<§r§fprecio§l§8>§r§f §l§8<§r§fnombre1§l§8>§r§f §l§8<§r§fnombre2§l§8>§r§f §8- §fAgregar piedra{n}§8- §f/stone deletestone §l§8<§r§fid§l§8>§r§f §8- §fEliminar piedra{n}§8- §f/stone stones §8-§f Lista de piedras{n}§8- §f/stone remover §l§8<§r§fjugador§l§8>§r§f §l§8<§r§fid§l§8>§r§f §8- §fEliminar protección{n}§8- §f/stone edit §l§8<§r§fjugador§l§8>§r§f §l§8<§r§fid§l§8>§r§f §l§8<§r§fnuevo_rango§l§8>§r§f §8- §fEditar rango de piedra{n}§8- §fPuedes usar el comando más corto §e/sn (subcomando) \n"
+ayuda-stone-solo: "§fUsa §e/stone ayuda §fpara ver los comandos de admin del plugin \n"
+
+ayuda-stoneprotect: "§r§fComandos normales StoneProtect §l§8|§r§f{n}§8- §f/stoneprotect comprar §l§8<§r§fid§l§8>§r§f §8-§f Comprar piedra{n}§8- §f/stoneprotect lista §8-§f Lista de piedras{n}§8- §f/stoneprotect homes §8-§f Ver tus homes{n}§8- §f/stoneprotect sethome §l§8<§r§fnombre§l§8>§r§f §8-§f Establecer home{n}§8- §f/stoneprotect delhome §l§8<§r§fnombre§l§8>§r§f §8-§f Eliminar home{n}§8- §f/stoneprotect home §l§8<§r§fnombre§l§8>§r§f §8-§f Teletransportarse a home{n}§8- §f/stoneprotect agregar §l§8<§r§fjugador§l§8>§r§f §8-§f Agregar ayudante{n}§8- §f/stoneprotect remover §l§8<§r§fjugador§l§8>§r§f §8-§f Quitar ayudante{n}§8- §f/stoneprotect transferir §l§8<§r§fjugador§l§8>§r§f §8-§f Transferir protección{n}§8- §f/stoneprotect ver on|off §8-§f Ver rango de piedra{n}§8- §f/stoneprotect informacion §8-§f Info de protección{n}§8- §fPuedes usar el comando más corto §e/st (subcomando) \n"
+ayuda-stoneprotect-solo: "§fUsa §e/stoneprotect §fayuda para ver los comandos para usuarios \n"
+
+uso-addstone: "§fPara crear piedras utiliza el comando /stone addstone §l§8§l§8<§r§f§r§fid§l§8>§r§f §l§8<§r§frango§l§8>§r§f §l§8<§r§fprecio§l§8>§r§f §l§8<§r§fnombre1§l§8>§r§f §l§8<§r§fnombre2§l§8>§r§f \n"
+uso-deletestone: "§fPara eliminar piedras utiliza el comando /stone deletestone §l§8<§r§fid§l§8>§r§f \n"
+uso-remover: "§fPara remover la protección de un jugador utiliza el comando /stone remover §l§8<§r§fjugador§l§8>§r§f §l§8<§r§fid§l§8>§r§f \n"
+uso-edit: "§fPara editar el rango de protección de piedra de un jugador utiliza /stone edit §l§8<§r§fjugador§l§8>§r§f §l§8<§r§fid§l§8>§r§f §l§8<§r§fnuevo_rango§l§8>§r§f \n"
+
+uso-comprar: "§fPara comprar piedra de protección utiliza /stoneprotect comprar §l§8<§r§fid§l§8>§r§f \n"
+uso-sethome: "§fPara marcar un home en tu protección utiliza /stoneprotect sethome §l§8<§r§fnombre§l§8>§r§f \n"
+uso-delhome: "§fPara eliminar un home de tu protección utiliza /stoneprotect delhome §l§8<§r§fnombre§l§8>§r§f \n"
+uso-home: "§fPara ir a un home de tu protección utiliza el comando /stoneprotect home §l§8<§r§fnombre§l§8>§r§f \n"
+uso-agregar: "§fPara agregar a un jugador como ayudante utiliza el comando /stoneprotect agregar §l§8<§r§fjugador§l§8>§r§f \n"
+uso-remover-user: "§fPara eliminar a un jugador ayudante de tu protección utiliza /stoneprotect remover §l§8<§r§fjugador§l§8>§r§f \n"
+uso-transferir: "§fPara dar tu protección a otro jugador usa /stoneprotect transferir §l§8<§r§fjugador§l§8>§r§f \n"
+uso-ver: "§fPara ver el rango de tu protección utiliza /stoneprotect ver on|off \n"
+
+piedra-agregada: "§fPiedra agregada: §7{name} §f(ID: §7{id}§f) \n"
+piedra-eliminada: "§fPiedra eliminada: §7ID:§f {id} \n"
+piedra-no-encontrada: "§cNo se encontró la piedra con ese ID \n"
+piedra-comprada: "§fHas comprado una piedra de protección de forma exitosa: §7{name} \n"
+
+lista-piedras: " \n§l§8||======= §r§fPiedras de protección§l§8 =======||"
+piedra-item: "§7ID §e{id}§f: §f{name} §7- §e${price} §7- §fRango:§e {range} \n"
+
+economy-no-encontrado: "§cNo se encontró el plugin de economía \n"
+dinero-insuficiente: "§fNo tienes suficiente dinero. Necesitas: §e${price} §7- Tienes: §e${dinero} \n"
+
+proteccion-creada: "§fProtección creada de forma exitosa: §f{name} §f(ID: §e{id}§f) \n"
+proteccion-creada-detalle: "§f¡Has creado una protección!{n}§7ID: §f{id}{n}§7Rango: §f{range} bloques \n"
+proteccion-eliminada: "§cProtección eliminada: §f{name} \n"
+proteccion-no-encontrada: "§fNo se encontró la protección \n"
+proteccion-transferida: "§fProtección transferida a: §e{player} \n"
+
+maximo-protecciones: "§cHas alcanzado el máximo de protecciones §f(§e{max}§f) \n"
+muy-cerca: "§cEstás muy cerca de otra protección \n"
+
+zona-protegida: "§fNo puedes interactuar en esta zona protegida \n"
+
+home-establecido: "§fHome establecido: §e{name} \n"
+home-eliminado: "§fHome eliminado: §f{name} \n"
+home-ya-existe: "§fYa tienes un home con ese nombre \n"
+home-no-existe: "§cNo tienes un home con ese nombre \n"
+home-teletransportado: "§fTeletransportado al home: §e{name} \n"
+mundo-no-encontrado: "§fNo se encontró el mundo del home \n"
+
+no-homes: "§cNo tienes homes establecidos \n"
+lista-homes-titulo: "§l§8||===== §r§fTus Homes §l§8=====|| \n"
+home-item: "§e{name}: §fX: {x} Y: {y} Z: {z} §7- §fMundo:§e {world} \n"
+
+ayudante-agregado: "§fAyudante agregado: §e{player} \n"
+ayudante-eliminado: "§fAyudante eliminado: §e{player} \n"
+ya-ayudante: "§fEse jugador ya es ayudante \n"
+no-ayudante: "§cEse jugador no es ayudante \n"
+
+transferencia-recibida: "§fHas recibido una protección de: §e{player} \n"
+no-puede-transferir: "§cEse jugador no puede recibir más protecciones \n"
+
+visualizacion-activada: "§fVisualización de rango de protección ha sido activado \n"
+visualizacion-desactivada: "§fVisualización de rango de protección ha sido desactivado \n"
+visualizacion-auto-desactivada: "§fVisualizacion de rango de protección ha sido desactivada automáticamente \n"
+
+entrando-tu-proteccion: "§fEstas entrando a tu protección \n"
+saliendo-tu-proteccion: "§fEstas Saliendo de tu protección \n"
+entrando-proteccion: "§fEntrando a la protección de: §e{player} \n"
+saliendo-proteccion: "§fSaliendo de la protección de: §e{player} \n"
+
+no-en-proteccion: "§fNo estás en una protección \n"
+fuera-de-proteccion: "§fDebes estar dentro de tu protección para hacer esto \n"
+
+info-proteccion: "§fInformación de Protección:{n}§7Dueño: §f{owner}{n}§7ID: §f{id}{n}§7Piedra: §f{stone}{n}§7Rango: §f{range}{n}§7Ayudantes: §f{helpers} \n"
+
+rango-editado: "§7Rango editado: §fID§e {id} §7- §fNuevo rango: §e{rango} \n"
+
+comando-invalido: "§cComando inválido. Usa /stoneprotect ayuda \n"
